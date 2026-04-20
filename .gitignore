@@ -1,0 +1,107 @@
+# =========================
+# 🔹 Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.log
+
+# =========================
+# 🔹 Virtual Environment
+# =========================
+venv/
+.env/
+env/
+ENV/
+.venv/
+
+# =========================
+# 🔹 Environment Variables
+# =========================
+.env
+.env.local
+.env.*
+
+# =========================
+# 🔹 FastAPI / Backend
+# =========================
+*.log
+logs/
+tmp/
+
+# =========================
+# 🔹 ChromaDB / Vector DB (IMPORTANT)
+# =========================
+db/
+chroma/
+chroma_db/
+persist_directory/
+
+# =========================
+# 🔹 Hugging Face Cache
+# =========================
+.cache/
+huggingface/
+hf_cache/
+
+# =========================
+# 🔹 Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# 🔹 Node / React (if used)
+# =========================
+node_modules/
+build/
+dist/
+
+# =========================
+# 🔹 OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# 🔹 VS Code / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# 🔹 Large Files (Avoid Upload)
+# =========================
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# =========================
+# 🔹 Models / Embeddings
+# =========================
+*.bin
+*.pt
+*.onnx
+*.h5
+
+# =========================
+# 🔹 Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# 🔹 Testing / Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# =========================
+# 🔹 Misc
+# =========================
+*.bak
+*.swp
