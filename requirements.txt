@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+streamlit==1.33.0
+numpy==1.26.4
+
+transformers==4.37.2
+torch==2.1.2
+accelerate==0.27.2
+
+langchain==0.1.16
+langchain-community==0.0.34
+langchain-text-splitters==0.0.1
+
+chromadb==0.4.24
+sentence-transformers==2.6.1
+
+pypdf==4.2.0
+
+tqdm
+typing-extensions
