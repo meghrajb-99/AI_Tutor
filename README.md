@@ -1,5 +1,5 @@
 ---
-title: Ai Tutor Meghraj
+title: Ai Tutor Project
 emoji: 🌍
 colorFrom: green
 colorTo: indigo
